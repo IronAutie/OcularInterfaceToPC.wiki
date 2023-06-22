@@ -1,0 +1,1 @@
+NOTE:  Only the copy of the project report submitted to the advisor is actually signed by that person as an indication of submittal.  What has been uploaded into this wiki is a personal copy held by the student, which by custom at the time is not signed by the advisor.
