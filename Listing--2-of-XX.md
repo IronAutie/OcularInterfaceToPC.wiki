@@ -4,3 +4,5 @@
 
 ![SKM_C25823062213470_0037](https://github.com/IronAutie/OcularInterfaceToPC/assets/77251957/cfa953ed-81b5-40e7-b32f-a962d82d94d1)
 
+![SKM_C25823062213470_0039](https://github.com/IronAutie/OcularInterfaceToPC/assets/77251957/5c55a5f3-ac4f-4c12-ab8b-c32c08f214bd)
+
