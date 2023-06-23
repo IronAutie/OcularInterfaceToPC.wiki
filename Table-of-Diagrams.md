@@ -16,9 +16,9 @@
 
 [Diagram  8 of 10](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--8-of-10)
 
-[(Return to Table Of Contents)](https://github.com/IronAutie/OcularInterfaceToPC/wiki)
-
 [Diagram  9 of 10](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--9-of-10)
 
 [Diagram  10 of 10](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--10-of-10)
+
+[(Return to Table Of Contents)](https://github.com/IronAutie/OcularInterfaceToPC/wiki)
 
