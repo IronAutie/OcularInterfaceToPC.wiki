@@ -4,7 +4,7 @@
 
 [Diagram  2 of 10: Digitizer installation card and equipment hookup.](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--2-of-10)
 
-[Diagram  3 of 10](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--3-of-10)
+[Diagram  3 of 10: Eye images.](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--3-of-10)
 
 [Diagram  4 of 10](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--4-of-10)
 
