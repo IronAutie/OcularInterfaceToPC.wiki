@@ -2,3 +2,7 @@
 
 ![SKM_C25823062213470_0053](https://github.com/IronAutie/OcularInterfaceToPC/assets/77251957/39fb31c0-5a32-4142-9147-8c75a9145d07)
 
+![SKM_C25823062213470_0054](https://github.com/IronAutie/OcularInterfaceToPC/assets/77251957/5782f731-9110-44e4-94f1-18c736130922)
+
+![SKM_C25823062213470_0056](https://github.com/IronAutie/OcularInterfaceToPC/assets/77251957/044306fb-bb3b-4a1a-a4f4-ef79f0404254)
+
