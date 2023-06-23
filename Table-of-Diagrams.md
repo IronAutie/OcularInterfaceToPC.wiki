@@ -2,7 +2,7 @@
 
 [Diagram  1 of 10: Elementary equipment configuration, and interaction with user.](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--1-of-10)
 
-[Diagram  2 of 10](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--2-of-10)
+[Diagram  2 of 10: Digitizer installation card and equipment hookup.](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--2-of-10)
 
 [Diagram  3 of 10](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--3-of-10)
 
