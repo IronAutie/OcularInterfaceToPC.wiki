@@ -1,4 +1,4 @@
-[ ^](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--1-of-10)
+[ ^](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Table-of-Diagrams)
 
 <code>&nbsp;</code>
 
