@@ -10,7 +10,7 @@
 
 [Diagram  5 of 10: Depiction of search geometry to find pupil center (optimum search).](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--5-of-9)
 
-[Diagram  6 of 10](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--6-of-9)
+[Diagram  6 of 10: Grid scan pattern, geometric relations to an arbitrary grid center, clipping effects.](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--6-of-9)
 
 [Diagram  7 of 10](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--7-of-9)
 
