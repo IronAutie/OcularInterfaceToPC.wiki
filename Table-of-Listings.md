@@ -1,10 +1,10 @@
-[Listing 1](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Listing--1-of-5)
+[Listing 1](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Listing-1-of-5)
 
-[Listing 2](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Listing--2-of-5)
+[Listing 2](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Listing-2-of-5)
 
-[Listing 3](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Listing--3-of-5)
+[Listing 3](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Listing-3-of-5)
 
-[Listing 4](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Listing--4-of-5)
+[Listing 4](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Listing-4-of-5)
 
 [Listing 5](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Listing-5-of-5)
 
