@@ -2,7 +2,7 @@
 
 [Listing 2: Grid search support routines.](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Listing--2-of-5)
 
-[Listing 3](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Listing-3-of-5)
+[Listing 3: Pixel grid scanning routine.](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Listing-3-of-5)
 
 [Listing 4](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Listing-4-of-5)
 
