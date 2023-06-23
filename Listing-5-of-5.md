@@ -1,6 +1,6 @@
 [ ^](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Table-of-Listings)
 
-[ <](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Listing--4-of-5)
+[ <](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Listing-4-of-5)
 
 <code>&nbsp;</code>
 
