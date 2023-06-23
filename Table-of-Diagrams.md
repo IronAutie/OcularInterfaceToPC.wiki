@@ -16,7 +16,7 @@
 
 [Diagram  8 of 10: Depiction of search directions through new centerlines toward convergence.](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--8-of-9)
 
-[Diagram  9 of 10](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--9-of-9)
+[Diagram  9 of 10: Mapping changes in pupil center positions to selections on a numeric keypad for cursor.](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--9-of-9)
 
 [(Return to Table Of Contents)](https://github.com/IronAutie/OcularInterfaceToPC/wiki)
 
