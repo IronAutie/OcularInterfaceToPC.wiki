@@ -1,6 +1,6 @@
 [Listing 1: Digitizer card interface routines.](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Listing--1-of-5)
 
-[Listing 2](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Listing--2-of-5)
+[Listing 2: Grid search support routines.](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Listing--2-of-5)
 
 [Listing 3](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Listing-3-of-5)
 
