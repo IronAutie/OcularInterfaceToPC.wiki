@@ -8,7 +8,7 @@
 
 [Diagram  4 of 10: Eye images (continued).](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--4-of-9)
 
-[Diagram  5 of 10](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--5-of-9)
+[Diagram  5 of 10: Depiction of search geometry to find pupil center (optimum search).](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--5-of-9)
 
 [Diagram  6 of 10](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--6-of-9)
 
