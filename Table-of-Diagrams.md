@@ -6,7 +6,7 @@
 
 [Diagram  3 of 10: Eye images.](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--3-of-10)
 
-[Diagram  4 of 10](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--4-of-10)
+[Diagram  4 of 10: Eye images (continued).](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--4-of-10)
 
 [Diagram  5 of 10](https://github.com/IronAutie/OcularInterfaceToPC/wiki/Diagram--5-of-10)
 
