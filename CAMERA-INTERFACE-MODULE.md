@@ -1,3 +1,5 @@
+
+```
 ( COM 9020, INDEPENDENT STUDY PROJECT )
 (           "FOR YOUR EYES ONLY"      )
 ( VILLANOVA UNIV. COMP. SCI. DEPT.    )
@@ -52,3 +54,5 @@ HEX                ( LITERALS BASE 16 )
 (    WHICH CARD      [ SLOT NO. ]     )
 ( IS BYTE IN THAT PLACE IN THAT CARD? )
 ( [ 1 ON TOS IF TRUE, 0 OTHERWISE ]   )
+```
+
