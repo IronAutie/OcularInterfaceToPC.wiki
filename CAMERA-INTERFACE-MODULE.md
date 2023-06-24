@@ -91,62 +91,25 @@ HEX                ( LITERALS BASE 16 )
   LOOP            ( NEXT BYTE         )
   AND? C@
 ;
-91
-92
-93
-FOR THESE OPERANDS :
-94 ( A BYTE PATTERN IN REVERSE ORDER
-95 (
-PATTERN SIZE [ FROM 1 ]
-96 (WHAT CARD HAS THE PATTERN?
-)
->
->
-97 SOME SLOT NUMBER, ELSE 255 ]
->
-98
-99
-WHATCARD?
-< FUNCTION NAME
->
-100
-FF OR? C!
-< SET "OR" FLAG
->
-101
-HIBYTE C!
-< GET SIZE
->
-102
-7 1 +
-( SLOTS 7
->
-103 0
-(THRU O
->
-106
-107
-104 DO
-105 I SLOT# C! INCARD? IF
-1080 I OR? C!
-(EACH SLOT DO :
->
-< FOR SOME CARD
->
-< PATTERN IN CARD?
->
-( YES :
->
-Plate 4
-109
-LEAVE
-110
-THEN
-<
-( GET CARD'S SLOT LEAVE LOOP
->
->
-( NO : DO NOTHING >
+
+( FOR THESE OPERANDS :                )
+(    A BYTE PATTERN IN REVERSE ORDER  )
+(    PATTERN SIZE [ FROM 1 ]          )
+( WHAT CARD HAS THE PATTERN?          )
+( [ SOME SLOT NUMBER, ELSE 255 ]      )
+
+: WHATCARD?       ( FUNCTION NAME     )
+  FF OR? C!       ( SET "OR" FLAG     )
+  HIBYTE C!       ( GET SIZE          )
+  7 1 +           ( SLOTS 7           )
+  0               (  THRU 0           )
+  DO              ( EACH SLOT DO :    )
+    I SLOT# C!    ( FOR SOME CARD     )
+    INCARD?       ( PATTERN IN CARD?  )
+    IF            ( YES :             )
+     I OR? C!     (  GET CARD'S SLOT  )
+     LEAVE        (  LEAVE LOOP       )
+    THEN          ( NO : DO NOTHING   )
 
 ```
 
