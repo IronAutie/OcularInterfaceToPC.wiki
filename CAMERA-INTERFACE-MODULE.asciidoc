@@ -1,22 +1,15 @@
 ( COM 9020, INDEPENDENT STUDY PROJECT )
-
 (           "FOR YOUR EYES ONLY"      )
-
 ( VILLANOVA UNIV. COMP. SCI. DEPT.    )
-
 ( SPRING SEMESTER 1985                )
-
 (           FOR DR. RHODES            )
-
 (           BY ANDREW FINE            )
-
 (         - MICROSPEED SOURCE CODE    )
-
 (           CAMERA INTERFACE MODULE   )
 
 HEX                ( LITERALS BASE 16 )
 
-( --- GLOSSARY OF FUNCTIONS           )
+( --- GLOSSARY OF FUNCTIONS ---       )
 
 ( DROPX      : DROP X BYTES OFF STACK!)
 ( ATCARD?    : BYTE AT LOC IN CARD?   )
