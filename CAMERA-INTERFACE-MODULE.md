@@ -55,99 +55,42 @@ HEX                ( LITERALS BASE 16 )
 ( IS BYTE IN THAT PLACE IN THAT CARD? )
 ( [ 1 ON TOS IF TRUE, 0 OTHERWISE ]   )
 
-56: ATCARD?
-(FUNCTION NAME
-57
-SLOT# C!
-( GET VARS FROM STK >
-58
-BYTE# C!
-59
-BYTE C!
-60
-SLOT# Ca
-< SLOT TO ADDR BLK )
-61
-100 *
-62
-C000 +
-< BASE CARD 10 ADDR)
-63
-BYTE# C@ +
-(ADD BYTE OFFSET
-)
-64 Ca
-< BYTE FR. CARD
->
-65
-BYTE ca
-< GET BYTE QUERY)
-66
-< COMPARE BYTES
->
-67 ;
-68
-69 FOR THESE OPERANDS :
-)
-70 (
-71 (
-A BYTE PATTERN IN REVERSE ORDER > PATTERN SIZE I FROM 1 ]
->
-72 IS BYTE PATTERN IN PRESENT SLOT#? 73 ([ 1 ON TOS IF TRUE, 0 OTHERWISE )
->
-)
-74
-75
-INCARD?
-( FUNCTION NAME
->
-76
-1 AND? C!
-< PRESENT "AND" FLAG)
-77
-HIBYTE C@ 1 +
-78
-1
-79 DO
-< EACH BYTE DO :
-80 I PICK
-< GET THE BYTE
-81
-1 1 -
-< WHERE ON CARD?
-> >
-82
-SLOT# Ca
-< WHICH CARD?
->
-83
-ATCARD?
-< IS BYTE THERE?
->
-84
-IF
-< YES: DO NOTHING
-85
-ELSE
-( NO :
-)
-86
-0 AND? C!
-<
-MAKE "AND" FALSE >
-87
-LEAVE
-{
-LEAVE LOOP
->
-88
-THEN
-89
-LOOP
-(NEXT BYTE
->
-90
-AND? Ca
+: ATCARD?         ( FUNCTION NAME     )
+  SLOT# C!        ( GET VARS FROM STK )
+  BYTE# C!
+  BYTE  C!
+   SLOT# C@       ( SLOT TO ADDR BLK  )
+   100 *
+   C000 +         ( BASE CARD IO ADDR )
+   BYTE# C@ +     ( ADD BYTE OFFSET   )
+   C@             ( BYTE FR. CARD     )
+  BYTE C@         ( GET BYTE QUERY    )
+  =               ( COMPARE BYTES     )
+;
+
+( FOR THESE OPERANDS :                )
+(    A BYTE PATTERN IN REVERSE ORDER  )
+(    PATTERN SIZE [ FROM 1 ]          )
+( IS BYTE PATTERN IN PRESENT SLOT#?   )
+( [ 1 ON TOS IF TRUE, 0 OTHERWISE ]   )
+
+: INCARD?         ( FUNCTION NAME     )
+  1 AND? C!       ( PRESENT "AND" FLAG)
+  HIBYTE C@ 1 +
+  1
+  DO              ( EACH BYTE DO :    )
+   I PICK         ( GET THE BYTE      )
+   I 1 -          ( WHERE ON CARD?    )
+   SLOT# C@       ( WHICH CARD?       )
+   ATCARD?        ( IS BYTE THERE?    )
+   IF             ( YES : DO NOTHING  )
+   ELSE           ( NO  :             )
+    0 AND? C!     (  MAKE "AND" FALSE )
+    LEAVE         (  LEAVE LOOP       )
+   THEN
+  LOOP            ( NEXT BYTE         )
+  AND? C@
+;
 91
 92
 93
