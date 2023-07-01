@@ -110,6 +110,61 @@ HEX                ( LITERALS BASE 16 )
      I OR? C!     (  GET CARD'S SLOT  )
      LEAVE        (  LEAVE LOOP       )
     THEN          ( NO : DO NOTHING   )
+  LOOP	          ( NEXT CARD	      )
+  HIBYTE G? DROPX ( ERASE PATTERN     )
+  OR? G@	  ( SHOW ANSWER	      ) 
+;
+
+( NO OPERANDS :                       )
+( PRESET THE DS65 DIGITIZER CARD.     ) 
+( USE THE OFFSET CALCULATED IN THE    )
+( FUNCTION BELOW.	              )
+
+: SETPIA	  ( FUNCTION NAME     )
+  0
+  OFFSET G@
+  C001 + C!	  ( INIT PIA A TO 0   ) 
+  0
+  OFFSET C@
+  C003 + C!	  ( INIT PIA B TO 0   ) 
+  FF
+  OFFSET C@
+  C000 + C!	  ( INIT X DIR TO FF  ) 
+  FF
+  OFFSET C@
+  C002 + C!	  ( INIT Y DIR TO FF  ) 
+  34
+  OFFSET C@
+  C001 + C!	  ( CNTRL LINE 2 LOW  ) 
+  2C
+  OFFSET G@
+  C003 + G!	  ( AUTOSTROBE LINE 2 ) 
+;
+
+( NO OPERANDS :	                      )
+( PREPARE THE DS65 DIGITIZER CARD.    )
+( IF CARD NOT PRESENT, HALT!	      ) 
+
+: DS65! 	  ( FUNCTION NAME     )
+  8A 2A 85	  ( LEAD BYTES ON CARD)
+  3	          ( SIZE OF PATTERN   )
+  WHATCARD?	  ( WHAT CARD IS DS65?)
+  DUP	          ( COPY ANSWER       )
+  FF =	          ( CARD NOT IN APPLE?)
+  IF 	          ( YES :	      )
+   HOME	          ( CURSOR HOME	      )
+   " PLEASE INSERT THE DS65 DIGITIZER
+     CARD IN ANY AVAILABLE SLOT "
+   S.	          ( SHOW ERROR MESS.  )
+   CR	          ( CARRIAGE RETURN   )
+   FF3A CALL	  ( AUDIBLE ALARM     )
+   BASIC	  ( BOUNCE OUT,HALT!  )
+  ELSE	          ( NO:	              )
+   10 *	          ( MAP SLOT TO PAGE  )
+   80 +	          ( COMPUTE OFFSET    )
+   OFFSET C!	  ( STORE OFFSET      )
+   SETPIA	  ( PRESET DS65'S PIA ) 
+   THEN
 
 ```
 
