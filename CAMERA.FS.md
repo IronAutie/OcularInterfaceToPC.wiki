@@ -1,4 +1,3 @@
-
 ```
 ( COM 9020, INDEPENDENT STUDY PROJECT )
 (           "FOR YOUR EYES ONLY"      )
@@ -164,7 +163,34 @@ HEX                ( LITERALS BASE 16 )
    80 +	          ( COMPUTE OFFSET    )
    OFFSET C!	  ( STORE OFFSET      )
    SETPIA	  ( PRESET DS65'S PIA ) 
-   THEN
+  THEN
+;
 
+( NO OPERANDS :	                      )
+( ASSEMBLY LANGUAGE ROUTINE TO        )
+( DIGITIZE A POINT. POINT LOCATION IS )
+( STORED AT DX, DY. BRIGHTNESS STORED )
+( AT LOCATION PIXEL.                  )	
+		
+LABEL	   DOT?	  ( FUNCTION NAME     )
+ OFFSET	   LDA,	  ( INDEX REG. :=     )
+           TAY,	  ( CARD LOC. OFFSET  )
+ DX	   LDA,	  ( X DIR. := COORD.  )
+ C000  ,Y  STA,	
+ DY	   LDA,	
+ C002  ,X  STA,   ( Y DIR. := COORD.  )
+		
+ BEGIN,		  ( LOOP:             )
+  C001 ,Y  LDA,	  ( SEE PIA A FLAGS   )
+ ENDPL,		  ( UNTIL HI BIT LOW! )
+		
+ 3F #	   LDA,	
+ C000  ,Y  STA,	  ( TURN OFF OUTPUTS  )
+ CO00  ,X  LDA,	  ( LOC. PIXEL :=     )
+ PIXEL	   STA,	  ( BRIGHTNESS FOUND  )
+           RTS,	
+NEXT		
+		
+DEC		  ( RESET TO BASE 10  )
 ```
 
