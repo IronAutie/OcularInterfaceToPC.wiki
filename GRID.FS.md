@@ -103,32 +103,23 @@ CODE RANGE	  ( FUNCTION NAME     )
  MAG 	     STA, ( KEEP RESULT IN MAG) 
 NEXT
 
-( NO OPERANDS:
-( RESTRICTED MULTIPLICATION OF AN     ) 
-( INTEGER BY THE STEP SIZE.	      ) 
+( NO OPERANDS:                         )
+( RESTRICTED MULTIPLICATION OF AN      ) 
+( INTEGER BY THE STEP SIZE.	       ) 
 
-CODE STAR	  ( FUNCTION NAME     )
- STEP        LDA, ( GET STEP SIZE     )
-#L 111 165 
-III
+CODE STAR	  ( FUNCTION NAME      )
+ STEP        LDA, ( GET STEP SIZE      )
 
-112 BEGIN,	t MULT. LOOP
-
-113	CLC,
-
-114	#A	RDR, t ROT hqULTPLR RHT	?
-
-115	IFCC,	t IF CARRY CLEAR	? 
-116	h1PGD	RDL, t MULT. B'( 2	'1 
-117 THEN,
-
-113 EhdDCC,	t MULT. COMPLETE
-
-119	t WHEN STEP SHOWS IN? 
-120	t CARRY FLAG	? 
-121 NEXT
-
-122
+ BEGIN,	          ( MULT. LOOP )
+             CLC,
+  #A	     RDR, ( ROT MULTPLR RHT    )
+  IFCC, 	  ( IF CARRY CLEAR     ) 
+   MPCD	     ROL, ( MULT. BY 2         )
+  THEN,
+ ENDCC,	          ( MULT. COMPLETE     )
+                  ( WHEN STEP SHOWS IN ) 
+                  ( CARRY FLAG	       ) 
+NEXT
 
 123 t NO OPERANDS:	? 
 124 t CLIP GRID IF LO POINT UNDER BOUNDS! 
