@@ -165,5 +165,35 @@ NEXT
   7 ADDR C@ -	 ( NEW FINAL LOOP VAL   )
   TO	C !	 (  IS OLD - CORRECTN   )
   ELSE	         ( ELSE LEAVE AS IS     )
+   DROP 
+  THEN 
+;
 
+( NO OPERANDS:                          )
+( COMPUTE GRID DIMN'S ABOUT AN	        ) 
+( ARBITRARY CENTER!                     )
+
+: CLIFGRID	 ( FUNCTION NAME        )
+  RANGE  	 ( MAX DISPL FR CNTR    )
+  ORGX C@	 ( GET GNTR COORD       )
+  MAG C@ -	 ( SUBTRACT DISPL.	)
+  BOT ! GLIPLO	 ( CLIP LO X AXIS	)
+  BOT C@ XMIN C! ( STORE LO EDGE OF X   )
+  FROM C@ XFR C! ( STR INIT LOOP VAL    )
+  ORGX C@	 ( GET CNTR X COORD     )
+  MAG C@ +	 ( ADD DISPLACEMENT     )
+  TOP ! CLIPHI	 ( CLIP HI X AXIS	)
+  TO G@ XTO C!	 ( STR FINL LOOP VAL    )
+  ORGY C@	 ( GET CNTR Y COORD     )
+  MAG C@ -	 ( SUBTRACT DISPL.    	)
+  BOT ! CLIPLO	 ( CLIP LO Y AXIS       )
+  BOT C@ YMIN C! ( STORE LO EDGE OF Y   )
+  FROM C@ YFR C! ( STR INIT LOOP VAL    )
+  ORGY C@	 ( GET CNTR Y COORD     )
+  MAG C@ +	 ( ADD DISPLACEMENT     )
+  TOP ! CLIPHI	 ( CLIP HI Y AXIS       )
+  TO C@ YTO C!	 ( STR FINAL LOOP VAL   ) 
+;
+
+DEC	          ( RESET TO BASE 10    ) 
 ```
